@@ -1,0 +1,21 @@
+{
+  "name": "moving-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "better-sqlite3": "^11.10.0",
+    "lucide-react": "^1.16.0",
+    "next": "14.2.35",
+    "qrcode.react": "^4.2.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "uuid": "^14.0.0"
+  }
+}
